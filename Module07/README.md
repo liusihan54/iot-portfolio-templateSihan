@@ -95,3 +95,4 @@ This module covers the hardware interfacing, electrical characterization, safety
 * **ESP32 Serial Monitor:** Confirmed Wi-Fi IP assignment, `[MQTT] Connected!`, and periodic publishing `[MQTT TX] Topic: hsbi/conger/m7 | Payload: 23.5 (OK)`.
 * **Mobile Client (IoT MQTT Panel):** Dashboard `Module07` (`Sensor value: hsbi/conger/m7`) connected with cloud status active and displayed live updating values (`23.5`) with receive timestamps.
 
+## Self-Reflection
