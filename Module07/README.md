@@ -96,3 +96,4 @@ This module covers the hardware interfacing, electrical characterization, safety
 * **Mobile Client (IoT MQTT Panel):** Dashboard `Module07` (`Sensor value: hsbi/conger/m7`) connected with cloud status active and displayed live updating values (`23.5`) with receive timestamps.
 
 ## Self-Reflection
+https://github.com/liusihan54/iot-portfolio-templateSihan/blob/main/Reflections/ref07.md
