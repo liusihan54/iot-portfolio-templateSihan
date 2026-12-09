@@ -52,6 +52,8 @@ This sketch collects five valid measurements and uses their median. Invalid burs
 
 The original alarm thresholds were not recorded. The example values below must be checked against the actual mounting height and measured high-water position.
 
+https://github.com/Conger-Y/iot-portfolio-template/blob/main/Module%204/github.md
+
 ```cpp
 const int TRIG_PIN = 25;
 const int ECHO_PIN = 26;
@@ -162,6 +164,8 @@ The original experiment sketch used:
 
 The sensor was mounted approximately 10 cm above the cup rim. Its position remained fixed when comparing water levels.
 
+https://github.com/Conger-Y/iot-portfolio-template/blob/main/Module%204/github.md
+
 ```cpp
 #include <Wire.h>
 #include <Adafruit_VL53L0X.h>
@@ -265,6 +269,8 @@ The original calibration factor was not recorded. This reconstructed sketch calc
 6. Measure the cup at the selected fill conditions.
 
 Do not tare with the empty cup if the intention is to reproduce gross cup-plus-water readings. Subtract the measured empty-cup baseline afterward.
+
+https://github.com/Conger-Y/iot-portfolio-template/blob/main/Module%204/github.md
 
 ```cpp
 #include <HX711.h>
