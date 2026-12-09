@@ -126,3 +126,4 @@ https://github.com/user-attachments/assets/18cca1c7-530c-4776-83a0-22f05bdbb7e6
 
 ## Self-Reflection
 
+https://github.com/liusihan54/iot-portfolio-templateSihan/blob/main/Reflections/ref06.md
