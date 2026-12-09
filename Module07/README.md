@@ -64,6 +64,10 @@ This module covers the hardware interfacing, electrical characterization, safety
 | **Hysteresis Dead-Band** | Target fluctuates inside `15.2 cm – 18.7 cm` | `[HOLD]` logged continuously; servo remains completely stationary without chattering | **Hysteresis** eliminates boundary oscillation |
 | **Sensor Fault / Timeout** | Echo wire disconnected or object inside `< 2 cm` blind zone | `[SAFETY] Echo timeout / out-of-range -> Forced CLOSED` printed; servo forced to safe closed position | **Safety Interlock (Fail-Safe)** prevents runaway actuation |
 
+
+https://github.com/user-attachments/assets/79d18720-7324-452c-b416-18b2b9162447
+
+https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
 ---
 
 ## 4. Task 3 – 12 V Electromagnetic Lock & Thermal Protection (`task3-lock`)
