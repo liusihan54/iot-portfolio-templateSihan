@@ -46,12 +46,11 @@ This module covers the hardware interfacing, electrical characterization, safety
   * Half-step mode (`h4096`): 4096 steps per `360°` shaft revolution, smoother angular resolution.
 * **Thermal Observation:** Noticeable coil warming occurs during stationary holding when phase coils remain energized without releasing pins (`LOW`), illustrating static holding current dissipation ($P = I^2 R$).
 
-https://github.com/user-attachments/assets/9d36ba93-473a-4d37-9571-80dbe3922576
+<img width="1080" height="1919" alt="752277a89fa6d18186319835f2b5327d" src="https://github.com/user-attachments/assets/46da58e5-881a-4b14-82b5-742d45c29c2b" />
 
 Code to
 
-https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task2-sensor-loop
-
+https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task1-motors
 ---
 
 ## 3. Task 2 – Ultrasonic Closed-Loop Control (`task2-sensor-loop`)
