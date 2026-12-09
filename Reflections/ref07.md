@@ -1,1 +1,5 @@
+One practical difficulty was the SG90 servo vibrating near its closed position. The initial 0° command pushed it against its mechanical stop. Changing the closed angle to 15° and the open angle to 105° eliminated the idle vibration. This taught me that the commanded angle must be checked against the actual mechanism rather than assuming that the full software range is usable.
 
+The ultrasonic control experiment helped me understand hysteresis and fault handling. Using separate thresholds—opening below 15 cm and closing above 22 cm—kept the servo stationary when the target moved within the intermediate range. Disconnecting the Echo wire also demonstrated why missing measurements need an explicit response: the program forced the servo closed instead of continuing with an unreliable distance value.
+
+I also initially confused voltage measurement with current measurement during the motor test. Repeating the measurement with the meter connected in series gave approximately 0.06 A. Next time, I would check the meter connections and units before recording results, and document the final pin assignments and settings immediately after each successful test.
