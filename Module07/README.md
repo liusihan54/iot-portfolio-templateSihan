@@ -66,7 +66,9 @@ This module covers the hardware interfacing, electrical characterization, safety
 
 
 https://github.com/user-attachments/assets/79d18720-7324-452c-b416-18b2b9162447
+
 Code to
+
 https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
 ---
 
