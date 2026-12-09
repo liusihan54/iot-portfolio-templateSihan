@@ -19,10 +19,6 @@ Through designing, debugging, and documenting this module, we achieved four core
    * Maintained repository hygiene by excluding build artifacts (`.pio/`) via `.gitignore` and keeping pinout tables, current measurements, and firmware implementations strictly synchronized.
    * Evaluated real-world installation constraints (thermal dissipation, strain relief, fault tolerance) and consolidated debugging insights (`ref06.md`) through structured pod peer review.
 
-## 📁 Repository Structure
-- [`task1-panel/`](./task1-panel/) — 32×32 HUB75 panel bring-up, signal removal diagnostics, and power budget analysis.
-- [`task2-breathe/`](./task2-breathe/) — Dual-controller UART installation (`panel/` on 30-pin ESP32 DevKit + `stick/` on M5StickC-S3).
-- [`task3-play/`](./task3-play/) — Interactive pocket instrument (**Tilt Theremin**) on M5StickC-S3.
 
 ---
 
@@ -83,7 +79,7 @@ Through designing, debugging, and documenting this module, we achieved four core
 
  ### 100 %
  <img width="1080" height="1919" alt="c62a91d90cbfb34c8bf3a4957100126f" src="https://github.com/user-attachments/assets/a9b98c1e-5fdd-493b-abdf-31d06ab28f55" />
-
+[`task1-panel/`](./task1-panel/) — 32×32 HUB75 panel bring-up, signal removal diagnostics, and power budget analysis.<br/>
 ---
 ##  Task 2 — 
 
@@ -91,7 +87,7 @@ https://github.com/user-attachments/assets/18cca1c7-530c-4776-83a0-22f05bdbb7e6
 
 
 
-
+ [`task2-breathe/`](./task2-breathe/) — Dual-controller UART installation (`panel/` on 30-pin ESP32 DevKit + `stick/` on M5StickC-S3).<br/>- 
 
 
 
@@ -100,7 +96,7 @@ https://github.com/user-attachments/assets/18cca1c7-530c-4776-83a0-22f05bdbb7e6
 - **Story Hook:** *"Someone wants to play expressive music in a quiet museum corner without knowing music theory, because tilting a glowing pocket wand lets anyone intuitively feel pitch through color and sound."*
 - See [`task3-play/README.md`](./task3-play/README.md) for the five-line design note and demo video link.
 
-
+ [`task3-play/`](./task3-play/) — Interactive pocket instrument (**Tilt Theremin**) on M5StickC-S3.
 ---
 
 ## 📝 Study Log
