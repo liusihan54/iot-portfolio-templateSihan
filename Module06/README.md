@@ -123,3 +123,6 @@ https://github.com/user-attachments/assets/18cca1c7-530c-4776-83a0-22f05bdbb7e6
 3. **Two-Controller Separation Pays Off:** Offloading I2S MEMS audio RMS calculation and BMI270 IMU polling to the M5StickC-S3 keeps the ESP32 I2S DMA matrix refresh completely jitter-free.
 4. **Half-Duplex Audio Constraint:** On the M5StickC-S3 (ES8311 codec), microphone recording and speaker output cannot run simultaneously—interactive instruments must gate audio output (e.g., via `BtnA`) or use an external output device.
 5. **Core Joint Takeaway:** *Hardware pinout verification and power budgeting must happen before writing animation logic—AI scaffolding accelerates code structure, but physical signal and ground integrity decide whether first light succeeds.*
+
+## Self-Reflection
+
