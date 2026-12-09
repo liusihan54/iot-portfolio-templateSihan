@@ -70,13 +70,13 @@ https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task2-sens
 | **Hysteresis Dead-Band** | Target fluctuates inside `15.2 cm – 18.7 cm` | `[HOLD]` logged continuously; servo remains completely stationary without chattering | **Hysteresis** eliminates boundary oscillation |
 | **Sensor Fault / Timeout** | Echo wire disconnected or object inside `< 2 cm` blind zone | `[SAFETY] Echo timeout / out-of-range -> Forced CLOSED` printed; servo forced to safe closed position | **Safety Interlock (Fail-Safe)** prevents runaway actuation |
 
-
-https://github.com/user-attachments/assets/79d18720-7324-452c-b416-18b2b9162447
+https://github.com/user-attachments/assets/9d36ba93-473a-4d37-9571-80dbe3922576
 
 Code to
 
-https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
----
+https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task2-sensor-loop
+
+
 
 ## 4. Task 3 – 12 V Electromagnetic Lock & Thermal Protection (`task3-lock`)
 
@@ -91,7 +91,12 @@ https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
 * **Interlock & Timeout Protection:**
   * Sending repeat activation commands (`t` / `o`) during active operation, cooldown, or sensor error (`-127.00 °C` transient disconnect) immediately triggers `Request rejected`.
   * Auto-release timer (`MAX_ENERGIZE_MS = 5000 ms` / `60000 ms`) cuts relay power automatically (`[SAFETY] Energize timeout reached -> Auto OFF`), preventing coil overheating.
+  * 
+https://github.com/user-attachments/assets/79d18720-7324-452c-b416-18b2b9162447
 
+Code to
+
+https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
 ---
 
 ## 5. Task 4 – MQTT Connectivity & Mobile Dashboard (`task4-connectivity`)
