@@ -110,6 +110,7 @@ https://github.com/Conger-Y/iot-portfolio-template/tree/main/Module07/task3-lock
 ### 5.2 Verification
 * **ESP32 Serial Monitor:** Confirmed Wi-Fi IP assignment, `[MQTT] Connected!`, and periodic publishing `[MQTT TX] Topic: hsbi/conger/m7 | Payload: 23.5 (OK)`.
 * **Mobile Client (IoT MQTT Panel):** Dashboard `Module07` (`Sensor value: hsbi/conger/m7`) connected with cloud status active and displayed live updating values (`23.5`) with receive timestamps.
+<img width="1280" height="2772" alt="2c1620d09de7c3c24b110c4dfae0b8d6" src="https://github.com/user-attachments/assets/863676fb-8ab4-4839-9928-226231901eb3" />
 
 Code to
 
